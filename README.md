@@ -1,20 +1,20 @@
-# Bridge BLE - Wi-Fi & Client REST API pe ESP32 (Arduino / C++)
+BLE - Wi-Fi Bridge & REST API Client on ESP32 (Arduino / C++)
 
-Proiect embedded realizat în Arduino IDE (C/C++) pentru ESP32, care implementează un server Bluetooth Low Energy (BLE) capabil să primească comenzi JSON de la un client mobil/web, să scaneze și să conecteze placa la rețele Wi-Fi, să interogheze un REST API extern (Breaking Bad API) prin HTTP GET și să returneze datele parsate prin notificări BLE.
+Embedded project built in Arduino IDE (C/C++) for ESP32, implementing a Bluetooth Low Energy (BLE) server capable of receiving JSON commands from a mobile/web client, scanning and connecting the board to Wi-Fi networks, querying an external REST API (Breaking Bad API) via HTTP GET, and returning the parsed data through BLE notifications.
 
-## Funcționalități Principale
+Main Features
 
-- Scanare rețele Wi-Fi (`getNetworks`) și transmiterea listei (SSID, RSSI, tip criptare) prin BLE.
-- Conectare dinamică la Wi-Fi (`connect`) pe baza credențialelor primite prin caracteristica BLE.
-- Interogare listă personaje (`getData`) și detalii individuale (`getDetails`) prin cereri HTTP GET și serializare/deserializare JSON (`ArduinoJson`).
+Wi-Fi network scanning (getNetworks) and sending the list (SSID, RSSI, encryption type) via BLE.
+Dynamic Wi-Fi connection (connect) based on credentials received through the BLE characteristic.
+Querying the character list (getData) and individual details (getDetails) via HTTP GET requests and JSON serialization/deserialization (ArduinoJson).
 
-## Structura Repository-ului
+Repository Structure
 
-- v1_Basic/BreakingBadAPI.ino — Versiunea de bază a serverului BLE și a clientului HTTP REST API.
-- v2_Extended/BrBadAPI2.ino — Versiunea extinsă a aplicației.
+v1_Basic/BreakingBadAPI.ino — Basic version of the BLE server and HTTP REST API client.
+v2_Extended/BrBadAPI2.ino — Extended version of the application.
 
-## Tehnologii Utilizate
+Technologies Used
 
-- Hardware / Platformă: ESP32 (Arduino Framework)
-- Protocoale: Bluetooth Low Energy (BLE Server, GATT Services & Characteristics, Notify), Wi-Fi, HTTP Client (REST API)
-- Librării: BLEDevice, WiFi, HTTPClient, ArduinoJson
+Hardware / Platform: ESP32 (Arduino Framework)
+Protocols: Bluetooth Low Energy (BLE Server, GATT Services & Characteristics, Notify), Wi-Fi, HTTP Client (REST API)
+Libraries: BLEDevice, WiFi, HTTPClient, ArduinoJson
